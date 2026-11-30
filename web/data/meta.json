@@ -1,17 +1,17 @@
 {
-  "snapshot": "snapshot_20261123T174815Z",
-  "generated_at": "2026-11-23T17:49:04.354810+00:00",
+  "snapshot": "snapshot_20261130T185121Z",
+  "generated_at": "2026-11-30T18:52:31.911336+00:00",
   "observed_at_min": "2026-10-15T18:56:47.149799+00:00",
-  "observed_at_max": "2026-11-23T17:47:32.774430+00:00",
-  "n_snapshots": 12,
-  "n": 1131,
+  "observed_at_max": "2026-11-30T18:50:49.500677+00:00",
+  "n_snapshots": 13,
+  "n": 1128,
   "por_fuente": {
-    "igdb": 631,
-    "rawg": 500
+    "igdb": 629,
+    "rawg": 499
   },
   "scoring": "v1",
   "matching": {
-    "filas_con_contraparte": 375,
+    "filas_con_contraparte": 373,
     "nota": "Identidad cruzada derivada (src/matching.py); las metricas nunca se fusionan entre fuentes."
   },
   "precios_pc": {
