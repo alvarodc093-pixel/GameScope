@@ -6,7 +6,7 @@
 
 ![Comparador de GameScope](docs/img/comparador.png)
 
-## En resumen
+## Resumen
 
 - **Problema:** las notas de prensa y de usuarios viven en sitios distintos, con escalas y número de votos distintos, y nadie las pone lado a lado por plataforma.
 - **Datos:** 1.131 juegos de IGDB y RAWG con precios de CheapShark, en snapshots semanales fechados.
