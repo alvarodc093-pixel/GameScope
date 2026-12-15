@@ -1,0 +1,22 @@
+{
+  "n": 1127,
+  "por_fuente": {
+    "rawg": {
+      "n": 499,
+      "con_critica": 434,
+      "con_usuario": 499,
+      "multiplataforma": 488
+    },
+    "igdb": {
+      "n": 628,
+      "con_critica": 499,
+      "con_usuario": 578,
+      "multiplataforma": 598
+    }
+  },
+  "observed_at_min": "2026-10-15T18:56:47.149799+00:00",
+  "observed_at_max": "2026-12-15T01:09:26.568385+00:00",
+  "archivo": "snapshot_20261215T010959Z.csv",
+  "creado_en": "2026-12-15T01:09:59.049239+00:00",
+  "append_only": true
+}

@@ -1,9 +1,9 @@
 {
-  "snapshot": "snapshot_20261207T185545Z",
-  "generated_at": "2026-12-07T18:57:20.498199+00:00",
+  "snapshot": "snapshot_20261215T010959Z",
+  "generated_at": "2026-12-15T01:11:59.292097+00:00",
   "observed_at_min": "2026-10-15T18:56:47.149799+00:00",
-  "observed_at_max": "2026-12-07T18:54:53.268959+00:00",
-  "n_snapshots": 14,
+  "observed_at_max": "2026-12-15T01:09:26.568385+00:00",
+  "n_snapshots": 15,
   "n": 1127,
   "por_fuente": {
     "igdb": 628,
